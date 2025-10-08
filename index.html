@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title><!-- Add your website title here --></title>
+  <meta name="description" content="<!-- Add your website description here -->" />
+  <style>
+    :root{
+      --accent:#0a6bce;
+      --accent-2:#0f8bd6;
+      --muted:#666;
+      --bg:#f5f8fb;
+      --card:#fff;
+      --radius:12px;
+      --maxw:1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eef4fb);color:#122;line-height:1.45}
+    .container{max-width:var(--maxw);margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;gap:22px}
+    .logo{
+      width:82px;height:82px;border-radius:16px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(10,107,206,0.18)
+    }
+    nav{margin-left:auto;display:flex;gap:14px}
+    nav a{color:var(--accent);text-decoration:none;font-weight:600}
+    .hero{
+      margin-top:18px;background:var(--card);padding:28px;border-radius:16px;box-shadow:0 6px 18px rgba(18,34,64,0.06);display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:center
+    }
+    .hero h1{margin:0 0 12px;font-size:28px}
+    .hero p{margin:0;color:var(--muted)}
+    .cta{margin-top:18px}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 14px rgba(18,34,64,0.04)}
+    .section{margin-top:22px}
+    .two-col{display:grid;grid-template-columns:1fr 380px;gap:18px}
+    footer{margin:28px 0 80px;color:var(--muted);font-size:14px;text-align:center}
+    form label{display:block;margin:8px 0 6px;font-weight:700;font-size:14px}
+    form input, form textarea, form select{width:100%;padding:10px;border-radius:8px;border:1px solid #d6e6f6;background:#fbfeff;font-size:14px}
+    .small{font-size:13px;color:var(--muted)}
+    .success{background:#e8f8ee;padding:12px;border-radius:10px;border:1px solid #c6eed0;color:#0a6b2b}
+    .footer-grid{display:flex;gap:16px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+    @media (max-width:980px){ .hero, .two-col{grid-template-columns:1fr} .grid{grid-template-columns:1fr} nav{display:none}}
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="logo" aria-hidden="true">Eurojust</div>
+      <div>
+        <div style="font-weight:800;font-size:18px">Eurojust/International Police</div>
+        <div class="small"><lostfundsassist.com</div>
+      </div>
+      <nav>
+        <a href="#home">Start</a>
+        <a href="#about">Über uns</a>
+        <a href="#services">Angebote</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <div>
+        <h1>Eurojust/International Police</h1>
+        <p>Eurojust & Internationale Polizei – Betrug
+
+Eurojust und internationale Polizeibehörden ermitteln grenzüberschreitend gegen Betrugsfälle, koordinieren Maßnahmen zwischen Ländern und unterstützen Opfer dabei, ihr Geld zurückzuerhalten.</p>
+
+        <div class="grid">
+          <div class="card">Unsere Mission</div>
+          <div class="card">Programme</div>
+          <div class="card">Resourcen</div>
+        </div>
+
+        <div class="cta">
+          <button class="btn" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Kontakt aufnehmen</button>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">Eurojust & International Police
+In partnership with European and global agencies, fraud networks are investigated, evidence is connected, and coordinated efforts support victims of cross-border scams.</div>
+      </aside>
+    </main>
+
+    <section id="about" class="section two-col">
+      <div class="card">Die Eurojust/International Police ist eine fiktive Informations- und Präventionsinitiative, die sich mit Themen wie Online-Betrug, digitaler Sicherheit und internationaler Zusammenarbeit beschäftigt.
+Unser Ziel ist es, Menschen über Risiken im Internet aufzuklären, Betrugsfälle zu erkennen und Betroffenen Wege aufzuzeigen, wie sie ihr Geld und Vertrauen zurückgewinnen können.
+Wir arbeiten inhaltlich an der Schnittstelle von Aufklärung, Schutz und Unterstützung – unabhängig, neutral und ausschließlich zu Bildungszwecken.</div>
+      <aside class="card">Quick Facts
+
+Gründung (fiktiv): 2025
+
+Schwerpunkt: Online-Betrug & Prävention
+
+Zielgruppe: Privatpersonen, Eltern, Schulen
+
+Partner: Eurojust, internationale Polizeibehörden (informativ)
+
+Charakter: Unabhängig · Nicht behördlich · Bildungsorientiert</aside>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Servicetitel</h2>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px">
+        <div class="card">Hilfe bei Online - Betrug</div>
+        <div class="card">Digitale Sicherheit & Beratung</div>
+        <div class="card">Unterstützung für Betroffene
+</div>
+        <div class="card">Unsere Dienste & Unterstützung</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Kontakt</h2>
+      <form action="https://formspree.io/f/mvgboqnl" method="POST">
+  <label for="name">Name</label>
+  <input id="name" name="name" type="text" placeholder="Ihr Name" required />
+
+  <label for="email">E-Mail</label>
+  <input id="email" name="email" type="email" placeholder="name@example.de" required />
+
+  <label for="phone">Telefonnummer</label>
+  <input id="phone" name="phone" type="tel" placeholder="+49 ..." required />
+
+  <label for="amount">Wie viel Geld wurde verloren?</label>
+  <input id="amount" name="amount" type="number" placeholder="Betrag" required />
+  <select name="currency" id="currency">
+    <option value="EUR" selected>EUR</option>
+    <option value="USD">USD</option>
+  </select>
+
+  <label for="message">Nachricht</label>
+  <textarea id="message" name="message" rows="6" placeholder="Ihre Nachricht..." required></textarea>
+
+  <button class="btn" type="submit">Absenden</button>
+</form>
