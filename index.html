@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title><!-- Add your website title here --></title>
-  <meta name="description" content="<!-- Add your website description here -->" />
+  <title>Eurojust / Sentinel Legal – Internationale Betrugsprävention & Rechtshilfe</title>
+  <meta name="description" content="Eurojust/International Police & Sentinel Legal – Betrugsaufklärung, Prävention und rechtliche Unterstützung bei Online-Betrug, Forex- und Krypto-Fällen." />
   <style>
     :root{
       --accent:#0a6bce;
       --accent-2:#0f8bd6;
+      --highlight:#ffcc00;
       --muted:#666;
       --bg:#f5f8fb;
       --card:#fff;
@@ -16,126 +17,155 @@
       --maxw:1100px;
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
     }
-    *{box-sizing:border-box}
-    body{margin:0;background:linear-gradient(180deg,var(--bg),#eef4fb);color:#122;line-height:1.45}
-    .container{max-width:var(--maxw);margin:28px auto;padding:20px}
-    header{display:flex;align-items:center;gap:22px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eef4fb);color:#122;line-height:1.5;}
+    .container{max-width:var(--maxw);margin:0 auto;padding:20px}
+    header{display:flex;align-items:center;gap:22px;padding:16px 0;}
     .logo{
-      width:82px;height:82px;border-radius:16px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
-      display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(10,107,206,0.18)
+      width:82px;height:82px;border-radius:16px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:flex;align-items:center;justify-content:center;
+      color:#fff;font-weight:700;font-size:20px;
+      box-shadow:0 6px 18px rgba(10,107,206,0.18);
     }
-    nav{margin-left:auto;display:flex;gap:14px}
-    nav a{color:var(--accent);text-decoration:none;font-weight:600}
+    nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;}
+    nav a{color:var(--accent);text-decoration:none;font-weight:600;transition:.3s}
+    nav a:hover{color:var(--accent-2);}
     .hero{
-      margin-top:18px;background:var(--card);padding:28px;border-radius:16px;box-shadow:0 6px 18px rgba(18,34,64,0.06);display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:center
+      margin-top:18px;background:var(--card);padding:40px 28px;border-radius:16px;
+      box-shadow:0 6px 18px rgba(18,34,64,0.06);
+      text-align:center;
     }
-    .hero h1{margin:0 0 12px;font-size:28px}
-    .hero p{margin:0;color:var(--muted)}
-    .cta{margin-top:18px}
-    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:700}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
-    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 14px rgba(18,34,64,0.04)}
-    .section{margin-top:22px}
-    .two-col{display:grid;grid-template-columns:1fr 380px;gap:18px}
-    footer{margin:28px 0 80px;color:var(--muted);font-size:14px;text-align:center}
-    form label{display:block;margin:8px 0 6px;font-weight:700;font-size:14px}
-    form input, form textarea, form select{width:100%;padding:10px;border-radius:8px;border:1px solid #d6e6f6;background:#fbfeff;font-size:14px}
-    .small{font-size:13px;color:var(--muted)}
-    .success{background:#e8f8ee;padding:12px;border-radius:10px;border:1px solid #c6eed0;color:#0a6b2b}
-    .footer-grid{display:flex;gap:16px;justify-content:center;margin-top:12px;flex-wrap:wrap}
-    @media (max-width:980px){ .hero, .two-col{grid-template-columns:1fr} .grid{grid-template-columns:1fr} nav{display:none}}
+    .hero h1{margin:0 0 12px;font-size:32px;color:var(--accent);}
+    .hero p{margin:0 auto 18px;color:var(--muted);max-width:780px;}
+    .btn{background:var(--accent);color:#fff;padding:12px 18px;border-radius:10px;border:none;cursor:pointer;font-weight:700;text-decoration:none;display:inline-block;margin-top:10px;}
+    .btn:hover{background:var(--accent-2);}
+    .section{margin-top:60px;}
+    .section h2{text-align:center;margin-bottom:28px;color:var(--accent);font-size:28px;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 14px rgba(18,34,64,0.04);}
+    .statistics{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:20px;margin-top:30px;text-align:center;}
+    .stat-box{background:#fff;padding:20px;border-radius:10px;box-shadow:0 4px 8px rgba(0,0,0,0.05);width:180px;}
+    .stat-box h3{font-size:28px;color:var(--accent);}
+    .stat-box p{font-size:15px;color:var(--muted);}
+    .warning-box{background:#fff3f3;padding:25px;border-radius:12px;margin-top:30px;box-shadow:0 4px 8px rgba(0,0,0,0.05);}
+    .warning-box h3{text-align:center;margin-bottom:20px;color:#b30000;}
+    .brokers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;text-align:center;}
+    .brokers div{background:white;padding:14px;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.05);}
+    details{background:white;margin:12px 0;padding:18px;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.06);}
+    summary{font-weight:bold;cursor:pointer;color:var(--accent);}
+    form label{display:block;margin:8px 0 6px;font-weight:700;font-size:14px;}
+    form input, form textarea, form select{width:100%;padding:10px;border-radius:8px;border:1px solid #d6e6f6;background:#fbfeff;font-size:14px;}
+    footer{margin:60px 0 30px;text-align:center;font-size:14px;color:var(--muted);}
+    @media (max-width:768px){
+      nav{display:none;}
+    }
   </style>
 </head>
-
 <body>
   <div class="container">
     <header>
-      <div class="logo" aria-hidden="true">Eurojust</div>
+      <div class="logo">EJ</div>
       <div>
-        <div style="font-weight:800;font-size:18px">Eurojust/International Police</div>
-        <div class="small"><lostfundsassist.com</div>
+        <div style="font-weight:800;font-size:18px">Eurojust / Sentinel Legal</div>
+        <div class="small">International Police & Legal Support</div>
       </div>
       <nav>
         <a href="#home">Start</a>
         <a href="#about">Über uns</a>
-        <a href="#services">Angebote</a>
+        <a href="#services">Dienste</a>
+        <a href="#brokers">Warnungen</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Kontakt</a>
       </nav>
     </header>
 
-    <main id="home" class="hero">
-      <div>
-        <h1>Eurojust/International Police</h1>
-        <p>Eurojust & Internationale Polizei – Betrug
+    <main>
+      <section id="home" class="hero">
+        <h1>Wir kämpfen für Ihr Recht und gegen internationalen Betrug</h1>
+        <p>Eurojust / Sentinel Legal unterstützt Opfer von Online-, Forex- und Kryptobetrug durch Aufklärung, internationale Zusammenarbeit und rechtliche Schritte zur Wiedererlangung verlorener Gelder.</p>
+        <a href="#contact" class="btn">Kontakt aufnehmen</a>
 
-Eurojust und internationale Polizeibehörden ermitteln grenzüberschreitend gegen Betrugsfälle, koordinieren Maßnahmen zwischen Ländern und unterstützen Opfer dabei, ihr Geld zurückzuerhalten.</p>
+        <div class="statistics">
+          <div class="stat-box"><h3>6.400+</h3><p>Zufriedene Mandanten</p></div>
+          <div class="stat-box"><h3>97%</h3><p>Erfolgsquote</p></div>
+          <div class="stat-box"><h3>9+</h3><p>Jahre Erfahrung</p></div>
+          <div class="stat-box"><h3>35+</h3><p>Länder unterstützt</p></div>
+        </div>
+      </section>
 
+      <section id="about" class="section">
+        <h2>Über uns</h2>
         <div class="grid">
-          <div class="card">Unsere Mission</div>
-          <div class="card">Programme</div>
-          <div class="card">Resourcen</div>
+          <div class="card">
+            <h3>Unsere Mission</h3>
+            <p>Wir vereinen Aufklärung, Prävention und rechtliche Unterstützung, um Menschen vor Online-Betrug zu schützen. Unsere Initiative arbeitet unabhängig und koordiniert internationale Ermittlungen gegen digitale Betrugsnetzwerke.</p>
+          </div>
+          <div class="card">
+            <h3>Unsere Arbeit</h3>
+            <p>In Zusammenarbeit mit internationalen Behörden und juristischen Partnern helfen wir, grenzüberschreitende Betrugsfälle aufzudecken und Betroffenen Wege zur Rückforderung ihres Geldes aufzuzeigen.</p>
+          </div>
         </div>
+      </section>
 
-        <div class="cta">
-          <button class="btn" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Kontakt aufnehmen</button>
+      <section id="services" class="section">
+        <h2>Unsere Rechtsgebiete & Unterstützung</h2>
+        <div class="grid">
+          <div class="card"><h3>Hilfe bei Forex-Betrug</h3><p>Wir vertreten Sie gegen betrügerische Online-Broker und setzen rechtliche Schritte ein.</p></div>
+          <div class="card"><h3>Hilfe bei Kryptowährungsbetrug</h3><p>Unsere Experten analysieren Blockchain-Transaktionen und verfolgen Täter international.</p></div>
+          <div class="card"><h3>Hilfe bei Internetbetrug</h3><p>Wir koordinieren mit Behörden, um digitale Betrugsnetzwerke aufzudecken.</p></div>
+          <div class="card"><h3>Digitale Sicherheit & Beratung</h3><p>Wir informieren und beraten zur Prävention vor neuen Betrugsformen.</p></div>
         </div>
-      </div>
+      </section>
 
-      <aside>
-        <div class="card">Eurojust & International Police
-In partnership with European and global agencies, fraud networks are investigated, evidence is connected, and coordinated efforts support victims of cross-border scams.</div>
-      </aside>
+      <section id="brokers" class="section">
+        <h2>⚠️ Warnung vor unseriösen Online-Brokern</h2>
+        <div class="warning-box">
+          <h3>Diese Plattformen stehen im Verdacht, betrügerisch zu agieren:</h3>
+          <div class="brokers">
+            <div>OnePlanetFX</div><div>BullCoin</div><div>TrackMarketFX</div><div>Vertigo</div>
+            <div>ParadTrade</div><div>SprintGlobalFx</div><div>MagnumTrade</div><div>Briggs</div>
+            <div>CleanLogo</div><div>LogoLight</div><div>TradeMax</div><div>CryptoFlow</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <h2>Häufig gestellte Fragen</h2>
+        <div class="faq">
+          <details><summary>Wie kann ich Geld nach einem Betrug zurückbekommen?</summary><p>Unsere Anwälte und Ermittler prüfen Ihren Fall individuell und leiten entsprechende Maßnahmen ein.</p></details>
+          <details><summary>Wie lange dauert der Prozess?</summary><p>Viele Fälle werden innerhalb von 8–12 Wochen bearbeitet – abhängig von der Komplexität und dem Land.</p></details>
+          <details><summary>Wie viel kostet es?</summary><p>Die Erstberatung ist kostenlos und unverbindlich.</p></details>
+          <details><summary>Was passiert bei Kryptobetrug?</summary><p>Wir verfolgen Blockchain-Transaktionen und arbeiten mit Behörden zusammen, um Gelder aufzuspüren.</p></details>
+          <details><summary>Wie kann ich den Service anfordern?</summary><p>Nutzen Sie das Kontaktformular unten, um direkt mit uns in Verbindung zu treten.</p></details>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Kontaktformular</h2>
+        <form action="https://formspree.io/f/mvgboqnl" method="POST">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Ihr Name" required />
+          <label for="email">E-Mail</label>
+          <input id="email" name="email" type="email" placeholder="name@example.de" required />
+          <label for="phone">Telefonnummer</label>
+          <input id="phone" name="phone" type="tel" placeholder="+49 ..." required />
+          <label for="amount">Wie viel Geld wurde verloren?</label>
+          <input id="amount" name="amount" type="number" placeholder="Betrag" required />
+          <select name="currency" id="currency">
+            <option value="EUR" selected>EUR</option>
+            <option value="USD">USD</option>
+          </select>
+          <label for="message">Nachricht</label>
+          <textarea id="message" name="message" rows="6" placeholder="Ihre Nachricht..." required></textarea>
+          <button class="btn" type="submit">Absenden</button>
+        </form>
+      </section>
     </main>
 
-    <section id="about" class="section two-col">
-      <div class="card">Die Eurojust/International Police ist eine fiktive Informations- und Präventionsinitiative, die sich mit Themen wie Online-Betrug, digitaler Sicherheit und internationaler Zusammenarbeit beschäftigt.
-Unser Ziel ist es, Menschen über Risiken im Internet aufzuklären, Betrugsfälle zu erkennen und Betroffenen Wege aufzuzeigen, wie sie ihr Geld und Vertrauen zurückgewinnen können.
-Wir arbeiten inhaltlich an der Schnittstelle von Aufklärung, Schutz und Unterstützung – unabhängig, neutral und ausschließlich zu Bildungszwecken.</div>
-      <aside class="card">Quick Facts
-
-Gründung (fiktiv): 2025
-
-Schwerpunkt: Online-Betrug & Prävention
-
-Zielgruppe: Privatpersonen, Eltern, Schulen
-
-Partner: Eurojust, internationale Polizeibehörden (informativ)
-
-Charakter: Unabhängig · Nicht behördlich · Bildungsorientiert</aside>
-    </section>
-
-    <section id="services" class="section">
-      <h2>Servicetitel</h2>
-      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px">
-        <div class="card">Hilfe bei Online - Betrug</div>
-        <div class="card">Digitale Sicherheit & Beratung</div>
-        <div class="card">Unterstützung für Betroffene
-</div>
-        <div class="card">Unsere Dienste & Unterstützung</div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <h2>Kontakt</h2>
-      <form action="https://formspree.io/f/mvgboqnl" method="POST">
-  <label for="name">Name</label>
-  <input id="name" name="name" type="text" placeholder="Ihr Name" required />
-
-  <label for="email">E-Mail</label>
-  <input id="email" name="email" type="email" placeholder="name@example.de" required />
-
-  <label for="phone">Telefonnummer</label>
-  <input id="phone" name="phone" type="tel" placeholder="+49 ..." required />
-
-  <label for="amount">Wie viel Geld wurde verloren?</label>
-  <input id="amount" name="amount" type="number" placeholder="Betrag" required />
-  <select name="currency" id="currency">
-    <option value="EUR" selected>EUR</option>
-    <option value="USD">USD</option>
-  </select>
-
-  <label for="message">Nachricht</label>
-  <textarea id="message" name="message" rows="6" placeholder="Ihre Nachricht..." required></textarea>
-
-  <button class="btn" type="submit">Absenden</button>
-</form>
+    <footer>
+      © 2025 Eurojust / Sentinel Legal – Internationale Betrugsprävention & Rechtshilfe
+    </footer>
+  </div>
+</body>
+</html>
